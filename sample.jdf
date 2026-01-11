@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><!--Created by CreateJDF--><JDF xmlns="http://www.CIP4.org/JDFSchema_1_1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Activation="Active" Category="DigitalPrinting" DescriptiveName="TestJob.pdf_WFFlat_464x320" ID="ID_3043" JobID="" JobPartID="" Status="Waiting" Type="Combined" Types="LayoutPreparation Imposition Interpreting Rendering DigitalPrinting" Version="1.3">
+<ResourcePool>
+<CustomerInfo Class="Parameter" CustomerJobName="TestJob.pdf_WFFlat_464x320" ID="ID_3044" Status="Available">
+<Contact ContactTypes="Customer">
+<Person DescriptiveName="FreeFlow Core"/>
+</Contact>
+</CustomerInfo>
+<RunList Class="Parameter" ID="ID_3045" PartIDKeys="Run" Status="Available">
+<RunList Pages="0 ~ -1">
+<LayoutElement>
+<FileSpec MimeType="application/pdf" URL="https://server/file.pdf"/>
+</LayoutElement>
+</RunList>
+</RunList>
+<Media Class="Consumable" ID="ID_3047" ProductID="Splendorgel Digital 340GSM" Status="Available"/>
+<LayoutPreparationParams ID="ID_3046" Sides="TwoSidedFlipY" Status="Available">
+<MediaRef rRef="ID_3047"/>
+</LayoutPreparationParams>
+<DigitalPrintingParams Class="Parameter" ID="ID_3048" Status="Available">
+<MediaRef rRef="ID_3047"/>
+</DigitalPrintingParams>
+<Component Class="Quantity" ComponentType="FinalProduct" ID="ID_3049" Status="Available"/>
+<InterpretingParams Class="Parameter" ID="ID_3050" Status="Available"/>
+<RenderingParams Class="Parameter" ID="ID_3051" Status="Available"/>
+</ResourcePool>
+<AuditPool/>
+<ResourceLinkPool>
+<CustomerInfoLink Usage="Input" rRef="ID_3044"/>
+<RunListLink CombinedProcessIndex="0 4" Usage="Input" rRef="ID_3045"/>
+<LayoutPreparationParamsLink CombinedProcessIndex="0" Usage="Input" rRef="ID_3046"/>
+<DigitalPrintingParamsLink CombinedProcessIndex="4" Usage="Input" rRef="ID_3048"/>
+<MediaLink CombinedProcessIndex="0 4" Usage="Input" rRef="ID_3047"/>
+<ComponentLink Amount="20.0" CombinedProcessIndex="4" Usage="Output" rRef="ID_3049"/>
+<InterpretingParamsLink Usage="Input" rRef="ID_3050"/>
+<RenderingParamsLink Usage="Input" rRef="ID_3051"/>
+</ResourceLinkPool>
+</JDF>
